@@ -1,0 +1,14 @@
+/Users/macbook/Desktop/problemsolv/ProblemSolv/ProblemSolv/bin/Debug/net10.0/ProblemSolv
+/Users/macbook/Desktop/problemsolv/ProblemSolv/ProblemSolv/bin/Debug/net10.0/ProblemSolv.deps.json
+/Users/macbook/Desktop/problemsolv/ProblemSolv/ProblemSolv/bin/Debug/net10.0/ProblemSolv.runtimeconfig.json
+/Users/macbook/Desktop/problemsolv/ProblemSolv/ProblemSolv/bin/Debug/net10.0/ProblemSolv.dll
+/Users/macbook/Desktop/problemsolv/ProblemSolv/ProblemSolv/bin/Debug/net10.0/ProblemSolv.pdb
+/Users/macbook/Desktop/problemsolv/ProblemSolv/ProblemSolv/obj/Debug/net10.0/ProblemSolv.GeneratedMSBuildEditorConfig.editorconfig
+/Users/macbook/Desktop/problemsolv/ProblemSolv/ProblemSolv/obj/Debug/net10.0/ProblemSolv.AssemblyInfoInputs.cache
+/Users/macbook/Desktop/problemsolv/ProblemSolv/ProblemSolv/obj/Debug/net10.0/ProblemSolv.AssemblyInfo.cs
+/Users/macbook/Desktop/problemsolv/ProblemSolv/ProblemSolv/obj/Debug/net10.0/ProblemSolv.csproj.CoreCompileInputs.cache
+/Users/macbook/Desktop/problemsolv/ProblemSolv/ProblemSolv/obj/Debug/net10.0/ProblemSolv.dll
+/Users/macbook/Desktop/problemsolv/ProblemSolv/ProblemSolv/obj/Debug/net10.0/refint/ProblemSolv.dll
+/Users/macbook/Desktop/problemsolv/ProblemSolv/ProblemSolv/obj/Debug/net10.0/ProblemSolv.pdb
+/Users/macbook/Desktop/problemsolv/ProblemSolv/ProblemSolv/obj/Debug/net10.0/ProblemSolv.genruntimeconfig.cache
+/Users/macbook/Desktop/problemsolv/ProblemSolv/ProblemSolv/obj/Debug/net10.0/ref/ProblemSolv.dll
