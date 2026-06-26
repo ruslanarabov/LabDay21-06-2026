@@ -1,4 +1,6 @@
-﻿#region Day
+﻿#region ifTasks
+
+#region Day
 
 // Console.WriteLine("Please enter day number:");
 // string day = Console.ReadLine();
@@ -372,4 +374,113 @@
 // {
 //     Console.WriteLine("Invalid input. Please enter a valid number.");
 // }
+#endregion
+
+#endregion
+
+#region whileTask
+
+#region 1. 1 den N eqeder
+
+// 1-dən N-ə qədər olan bütün ədədlərin cəmini hesablayan funksiya yaz.
+//     Input: 5
+// Output: 15 (1+2+3+4+5)
+// İpucu: dövr içində cəm dəyişəninə hər ədədi əlavə et.
+
+// while (true)
+// {
+//     Console.WriteLine("Please enter a number.");
+//     string input = Console.ReadLine();
+//     if (int.TryParse(input, out int number))
+//     {
+//         int sum = 0;
+//         for (int i = 0; i <= number; i++)
+//         {
+//             sum += i;
+//         }
+//         Console.WriteLine($"Sum: {sum}");
+//     }
+//     else
+//     {
+//         Console.WriteLine("Invalid input.");
+//     }
+// }
+
+#endregion
+
+#region 6. 0-a Qədər Cəm (while)
+// 6. 0-a Qədər Cəm (while)
+// İstifadəçi 0 daxil edənə qədər ardıcıl ədədləri oxuyan funksiya yaz. Oxunan bütün
+// ədədlərin cəmini hesablayıb, 0 daxil edildikdə nəticəni qaytar.
+// 0 cəmə daxil edilmir — o, sadəcə dövrü dayandırma siqnalıdır.
+//     Input: 3, 5, 2, 0
+// Output: 10 (3+5+2)
+// İpucu: while dövründən istifadə et; hər addımda daxil edilən ədədi yoxla — 0-dırsa dayandır.
+
+// while(true)
+// {
+//     Console.WriteLine("Please enter a number (0 to stop):");
+//     string input = Console.ReadLine();
+//     if (int.TryParse(input, out int number))
+//     {
+//         if (number == 0)
+//         {
+//             break;
+//         }
+//         int sum = 0;
+//          for (int i = 0; i <= number; i++)
+//          {
+//              sum += i;
+//          }
+//          Console.WriteLine($"Sum: {sum}");
+//     }
+//     else
+//     {
+//         Console.WriteLine("Invalid input. Please enter a valid number.");
+//     }
+// }
+
+#endregion
+
+#region Palidrom
+// 7. Palindrom Ədəd
+//     Verilmiş ədədin palindrom olub-olmadığını yoxlayan funksiya yaz. Palindrom — soldan
+//     sağa və sağdan sola eyni oxunan ədəddir.
+//     Palindromdursa true, deyilsə false qaytar.
+//     Input: 12321 → Output: true
+// Input: 12345 → Output: false
+// İpucu: ədədin tərsini düzəlt (son rəqəmləri ayırıb yenidən düz) və orijinalla müqayisə et; son
+//     rəqəmi ayırmaq üçün % 10, qalanı üçün / 10 işlət.
+
+
+// while (true)
+// {
+//     Console.WriteLine("Enter your number:");
+//     var input = Console.ReadLine();
+//     if (int.TryParse(input, out int number))
+//     {
+//         int reverse = 0;
+//         if (number % 10 == 1)
+//         {
+//             Console.WriteLine("true: Palidrom");
+//         }
+//         else
+//         {
+//             Console.WriteLine("false: Not Palidrom");
+//             
+//         }
+//     }
+//     else
+//     {
+//         Console.WriteLine("false: Enter an integer:");
+//     }
+//     
+// }
+
+// axirinci kod sehvdir
+
+#endregion
+
+//axirinci kod sehvdir palidrom olan
+
 #endregion
